@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive Design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website Title -->
+    <title>Smart Interactive Dashboard</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="header">
+
+            <h1>Smart Interactive Dashboard</h1>
+
+            <p>
+                Practice JavaScript DOM Manipulation & Interactive Web Elements
+            </p>
+
+        </header>
+
+        <!-- ================= DASHBOARD ================= -->
+
+        <div class="dashboard">
+
+            <!-- ========= CARD 1 ========= -->
+
+            <div class="card">
+
+                <h2>
+                    <i class="fa-solid fa-clock"></i>
+                    Live Digital Clock
+                </h2>
+
+                <h1 id="clock">
+                    00:00:00
+                </h1>
+
+            </div>
+
+            <!-- ========= CARD 2 ========= -->
+
+            <div class="card">
+
+                <h2>
+                    <i class="fa-solid fa-calculator"></i>
+                    Counter
+                </h2>
+
+                <h1 id="counter">
+                    0
+                </h1>
+
+                <div class="buttons">
+
+                    <button id="decrease">
+                        -
+                    </button>
+
+                    <button id="reset">
+                        Reset
+                    </button>
+
+                    <button id="increase">
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- ========= CARD 3 ========= -->
+
+            <div class="card">
+
+                <h2>
+
+                    <i class="fa-solid fa-quote-left"></i>
+
+                    Random Quote
+
+                </h2>
+
+                <p id="quote">
+
+                    Click the button to generate a quote.
+
+                </p>
+
+                <button id="quoteBtn">
+
+                    New Quote
+
+                </button>
+
+            </div>
+
+            <!-- ========= CARD 4 ========= -->
+
+            <div class="card">
+
+                <h2>
+
+                    <i class="fa-solid fa-keyboard"></i>
+
+                    Character Counter
+
+                </h2>
+
+                <textarea
+                    id="textInput"
+                    rows="6"
+                    placeholder="Start typing here..."></textarea>
+
+                <h3>
+
+                    Characters :
+
+                    <span id="charCount">
+
+                        0
+
+                    </span>
+
+                </h3>
+
+            </div>
+
+            <!-- ========= CARD 5 ========= -->
+
+            <div class="card">
+
+                <h2>
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    Password Visibility
+
+                </h2>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter Password">
+
+                <button id="showPassword">
+
+                    Show Password
+
+                </button>
+
+            </div>
+
+            <!-- ========= CARD 6 ========= -->
+
+            <div class="card">
+
+                <h2>
+
+                    <i class="fa-solid fa-moon"></i>
+
+                    Dark Mode
+
+                </h2>
+
+                <button id="themeBtn">
+
+                    Enable Dark Mode
+
+                </button>
+
+            </div>
+
+            <!-- ========= CARD 7 ========= -->
+
+            <div class="card">
+
+                <h2>
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    Like Button
+
+                </h2>
+
+                <button id="likeBtn">
+
+                    ❤️ Like
+
+                </button>
+
+                <h3>
+
+                    Likes :
+
+                    <span id="likeCount">
+
+                        0
+
+                    </span>
+
+                </h3>
+
+            </div>
+
+            <!-- ========= CARD 8 ========= -->
+
+            <div class="card">
+
+                <h2>
+
+                    <i class="fa-solid fa-palette"></i>
+
+                    Theme Changer
+
+                </h2>
+
+                <button class="color red"></button>
+
+                <button class="color blue"></button>
+
+                <button class="color green"></button>
+
+                <button class="color purple"></button>
+
+            </div>
+
+            <!-- ========= CARD 9 ========= -->
+
+            <div class="card">
+
+                <h2>
+
+                    <i class="fa-solid fa-list-check"></i>
+
+                    To-Do List
+
+                </h2>
+
+                <div class="todo-box">
+
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Enter a task">
+
+                    <button id="addTask">
+
+                        Add
+
+                    </button>
+
+                </div>
+
+                <ul id="taskList">
+
+                </ul>
+
+                <p id="taskMessage">
+
+                </p>
+
+            </div>
+
+            <!-- ========= CARD 10 ========= -->
+
+            <div class="card">
+
+                <h2>
+
+                    <i class="fa-solid fa-bars-progress"></i>
+
+                    Progress
+
+                </h2>
+
+                <div class="progress-container">
+
+                    <div
+                        class="progress-bar"
+                        id="progressBar">
+
+                    </div>
+
+                </div>
+
+                <h3>
+
+                    Progress :
+
+                    <span id="progressValue">
+
+                        0%
+
+                    </span>
+
+                </h3>
+
+                <br>
+
+                <button id="progressBtn">
+
+                    Increase Progress
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
